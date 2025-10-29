@@ -1,0 +1,118 @@
+/* #A7C7A3
+#FAF3E0
+#708D81
+#8B5E3C
+#FF6B6B
+#FFD93D
+#00BFA6
+#C77DFF 
+#1E3A8A
+#3B82F6
+#6B7280
+#F9FAFB */
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: #faf3e0;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+    padding: 30px;
+    background-color: #a7c7a3;
+    top: 0;
+    left: 0;
+}
+.h1-header{
+    color: white;
+    cursor: grabbing;
+}
+nav{
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+.nav-ul{
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+li{
+    list-style: none;
+}
+.a-li-head{
+    text-decoration: none;
+    color: aliceblue;
+    margin: 10px;
+}
+.a-li-head:hover{
+    color: rgb(188, 246, 186);
+}
+
+.main{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.table{
+    grid-template-columns: repeat(2, 200px);
+    width: 60%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    display: flex;
+    margin-top: 100px;
+}
+
+.judul-tabel, .data-tabel{
+    grid-template-rows: repeat(4, 1fr);
+    flex-direction: row;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.judul-tabel{
+    background-color: #708d81;
+    border-radius: 15px 15px 0 0;
+}
+.no-judul, .to-do-judul, .date-judul, .status-judul{
+    width: 25%;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    padding: 24px;
+    border-right: 2px solid rgba(13, 219, 20, 0.245);
+    /* border-radius: 15px 15px 0 0; */
+}
+.status-judul{
+    border-bottom-right-radius: 15px;
+}
+
+.data-tabel{
+    background-color: #a7c7a3;
+    border-radius: 0 0 15px 15px;
+}
+
+.no-data, .to-do-data, .date-data, .status-data{
+    width: 25%;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    padding: 24px;
+    border-right: 2px solid rgba(9, 139, 14, 0.125);
+    /* border-radius: 0 0 15px 15px; */
+}
+.status-data{
+    border-bottom-right-radius: 15px;
+}
